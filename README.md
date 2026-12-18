@@ -43,6 +43,11 @@ Variable Analysed
 - Length of Stay: Duration of hospitalisation
 - Patient Outcome: Binary outcome: Alive or Deceased
 
+Data Availability Statement
+
+- The individual-level patient records have been excluded from this repository to protect patient confidentiality.
+- The statistical methodology and aggregated research findings are provided for academic and portfolio purposes.
+
 The analytical approach involved:
 - Organising and coding patient records
 - Examining relationships using contingency tables
@@ -66,31 +71,38 @@ The analytical approach involved:
 | Odds Ratios | Interpreting relationship between predictors and outcomes | 
 
 ## 📌 Key Findings
+
 1. Patient Outcome Distribution
-Among the 609 patient records:
-- 445 patients (71.3%) were recorded as alive
-- 164 patients (26%) were recorded as deceased
+
+
+    Among the 609 patient records:
+     - 445 patients (71.3%) were recorded as alive
+     - 164 patients (26%) were recorded as deceased
   
-2. Logistic Regression Results
-The initial logistic regression model identified:
-- Sex: Statistically significant association with recorded patient outcome (p = 0.021)
-- Length of stay: Statistically significant association with recorded patient outcome (p = 0.003)
-- Age: No statistically significant association was identified in the fitted model (p = 0.959)
+3. Logistic Regression Results
+   
+   The initial logistic regression model identified:
+     - Sex: Statistically significant association with recorded patient outcome (p = 0.021)
+     - Length of stay: Statistically significant association with recorded patient outcome (p = 0.003)
+     - Age: No statistically significant association was identified in the fitted model (p = 0.959)
   
-These findings are specific to the study sample and should not be interpreted as evidence that age is generally unrelated to cancer survival.
+   These findings are specific to the study sample and should not be interpreted as evidence that age is generally unrelated to cancer survival.
 
 3. Model Selection
-Backward stepwise regression was applied to identify a more parsimonious model.
-- The final model retained sex and length of hospital stay.
-- Age was excluded because it did not contribute significantly within the fitted model.
+   
+   Backward stepwise regression was applied to identify a more parsimonious model.
+  
+    - The final model retained sex and length of hospital stay.
+    - Age was excluded because it did not contribute significantly within the fitted model.
 
-5. Model Evaluation
-The research assessed model fit using the Hosmer-Lemeshow goodness-of-fit test. The final model reported:
-- Hosmer-Lemeshow p-value: 0.681
-- Nagelkerke R²: 0.039
-- The Hosmer-Lemeshow test did not indicate significant lack of fit, although the low pseudo-R² suggests limited explanatory strength.
+4. Model Evaluation
+   
+   The research assessed model fit using the Hosmer-Lemeshow goodness-of-fit test. The final model reported:
+    - Hosmer-Lemeshow p-value: 0.681
+    - Nagelkerke R²: 0.039
+    - The Hosmer-Lemeshow test did not indicate significant lack of fit, although the low pseudo-R² suggests limited explanatory strength.
 
-The model  should therefore be regarded as an explanatory statistical model rather than a clinically validated survival prediction tool.
+    The model  should therefore be regarded as an explanatory statistical model rather than a clinically validated survival prediction tool.
 
 ## 💡 Key Analytical Skills Demonstrated
 This project demonstrated my ability to:
